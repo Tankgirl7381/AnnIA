@@ -1,1 +1,174 @@
 
+VOANH
+PERSONAL AI PLATFORM v3.0
+▸ NO AGENT ⌫ CLEAR + NEW ⬡ ARCHIVES
+0%
+OFFLINE ◈ CYBER ◈ MIDNIGHT ◈ LIGHT ⬡ API KEY ⚙ AGENT ⬡ DATA
+☰
+OFFLINE ◈ CYBER ◈ MIDNIGHT ◈ LIGHT
+▸ NO AGENT
+⬡ API KEY ⚙ AGENT ⬡ DATA
+⌫ CLEAR + NEW CHAT ⬡ ARCHIVES
+🎤 📎 SEND ▶
+⬡
+
+⬡ ARCHIVES
++ NOUVEAU
+
+Aucune conversation sauvegardée
+↓ ⬡
+
+⬡ MÉMOIRE GLOBALE
+EFFACER
++
+
+
+
+⬡ ACTIVATION API MISTRAL
+✕
+
+🔑 Clé API Mistral
+Format : min. 20 caractères — ex. sk-xxxxxxxxxxxxxxxxxxxxxxxx
+Annuler 🗑 SUPPRIMER 💾 ENREGISTRER ET ACTIVER
+GUIDE D'ACTIVATION — ACCÈS GRATUIT
+✦ Free Tier Mistral AI — Chiffres Officiels 2025
+Le Free Tier de Mistral AI donne accès aux modèles via l'API sans abonnement payant. Les limites exactes dépendent du modèle utilisé, mais typiquement :
+Modèles légers (Ministral, Mistral Small) : ~1 req/sec, plusieurs dizaines de milliers de tokens/min
+Modèles large (Mistral Large, Codestral) : ~500 req/heure, limites adaptées
+Aucun frais de carte bancaire pour commencer
+▸ Consultez console.mistral.ai → votre tableau de bord pour voir vos quotas en temps réel.
+PROCÉDURE EN 4 ÉTAPES
+Ouvrez console.mistral.ai dans votre navigateur
+Cliquez sur "Sign Up" → créez votre compte (email + mot de passe, ou OAuth Google)
+Dans le menu latéral, allez dans "API Keys" → cliquez "Create new key" → nommez-la (ex. voanh-key)
+Copiez la clé générée (visible une seule fois) → collez-la dans le champ ci-dessus
+🔒 Persistance garantie 365 jours
+Votre clé API est stockée dans un cookie sécurisé ET dans le stockage local de votre navigateur. Elle est automatiquement restaurée à chaque visite et n'est jamais transmise à aucun serveur tiers — uniquement envoyée directement à api.mistral.ai.
+Documentation officielle : docs.mistral.ai
+
+
+
+⚙ CRÉER UN AGENT IA
+✕
+
+▸ Qu'est-ce qu'un Agent VOANH ?
+Un Agent est un cerveau central qui dirige chaque conversation. Il définit la personnalité, le domaine d'expertise, le ton et les règles comportementales du modèle IA. Une fois activé, chaque réponse est façonnée par ses instructions. Vous pouvez créer plusieurs agents spécialisés (dev, rédaction, analyse, recherche…) et switcher selon la tâche.
+⬆ IMPORTER UN AGENT ✦ GÉNÉRER + D'AGENTS
+CONFIGURATION DU NOUVEL AGENT
+Nom de l'Agent *
+Rôle & Domaine d'Expertise *
+▸ Décrivez la spécialité, le ton souhaité et les capacités principales de cet agent.
+
+Tags Mémoire
+Séparés par des virgules
+Modèle préféré Auto (par défaut)
+Instructions Comportementales Avancées
+▸ Ces règles sont injectées dans chaque prompt système. Soyez précis pour un comportement optimal du cerveau central.
+Phrase d'Amorce (Contexte Initial)
+▸ Contexte de départ injecté au début de la conversation.
+
+PARAMÈTRES AVANCÉS (optionnel)
+
+Température
+0.7
+Style de réponse Auto Concis & Direct Détaillé & Exhaustif Formel & Professionnel Créatif & Innovant Pédagogique & Clair
+Instructions Interdites
+Annuler ⚙ CRÉER L'AGENT
+
+
+
+⬡ GESTION DES DONNÉES
+✕
+
+▸ Stockage 100% Local
+Toutes vos données (conversations, agents, mémoires) sont stockées dans la base IndexedDB de votre navigateur. Exportez-les pour les sauvegarder ou les transférer sur un autre appareil.
+
+
+—
+Conversations
+
+—
+Agents
+
+—
+Mémoires
+
+—
+Taille estimée
+EXPORTER VOS DONNÉES
+Téléchargez toutes vos données dans un fichier .voanh.json que vous pourrez réimporter à tout moment.
+⬇ TÉLÉCHARGER TOUTES LES DONNÉES
+IMPORTER DES DONNÉES
+Restaurez une sauvegarde précédente. Attention : les données existantes seront fusionnées (non remplacées).
+
+⬆
+Glissez votre fichier .voanh.json ici ou cliquez pour sélectionner
+
+FICHIER SÉLECTIONNÉ
+📄
+—
+—
+Analyse en cours…
+✕ Annuler ✓ VALIDER ET RESTAURER
+ZONE CRITIQUE
+⚠ SUPPRIMER TOUTES LES DONNÉES LOCALES
+Fermer
+
+
+
+VOANH
+PERSONAL AI PLATFORM
+Bienvenue sur VOANH AI
+Votre IA personnelle, configurée selon votre vision.
+Commençons par activer votre accès Mistral.
+🔑 Clé API Mistral *
+Obtenez votre clé gratuite sur console.mistral.ai → API Keys
+CONTINUER →
+
+Définissez votre IA
+Ces informations permettront à VOANH de générer automatiquement 20 agents spécialisés parfaitement adaptés à votre contexte.
+🎯 Nom de votre IA *
+Ce nom sera affiché dans l'interface et utilisé par vos agents.
+🚀 But principal de votre IA *
+▸ Plus vous êtes précis, plus les agents générés seront pertinents.
+← Retour GÉNÉRER MES AGENTS →
+
+Génération des Agents IA
+Mistral analyse votre profil et crée 20 agents ultra-spécialisés…
+
+⚙
+GÉNÉRATION EN COURS…
+Connexion à Mistral AI…
+
+🚀 LANCER VOANH AI →
+
+Erreur de génération
+↺ Réessayer Passer sans agents →
+
+
+
+✏ MODIFIER L'AGENT
+✕
+
+Nom de l'Agent *
+Rôle & Description *
+
+Tags Mémoire
+Modèle préféré Auto
+Instructions Comportementales
+Phrase d'Amorce
+
+PARAMÈTRES AVANCÉS
+
+Température (créativité)
+0.7
+0 = déterministe  •  1 = équilibré  •  2 = très créatif
+Max Tokens réponse
+4096
+Style de réponse Auto Concis & Direct Détaillé & Exhaustif Formel & Professionnel Créatif & Innovant Pédagogique & Clair
+Instructions Interdites (Never say…)
+Priorité Mémoire
+3
+1 = ignore mémoire  •  5 = mémoire maximale
+Annuler ⎘ Dupliquer 💾 ENREGISTRER
+
